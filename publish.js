@@ -42,7 +42,7 @@ var urls=[
 	'bcjnswdu.cc',
 ];      
       		
-var JumpPage="https://hjvideo71.com";
+var JumpPage="https://hjvideo72.com";
 
 var newestUrls = [];
 
