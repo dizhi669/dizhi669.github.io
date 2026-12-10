@@ -42,7 +42,7 @@ var urls=[
 	'kthsmqfmo.cc',
 ];      
       		
-var JumpPage="https://hjvideo72.com";
+var JumpPage="https://hjvideo73.com";
 
 var newestUrls = [];
 
