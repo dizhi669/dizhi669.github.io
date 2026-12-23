@@ -37,12 +37,12 @@ var emails = [
 ];
 
 var urls=[
+	'igneuncwzt.cc',
 	'omexzgjmbs.cc',
 	'wsplelfybg.cc',
-	'zyhytaphg.cc',
 ];      
       		
-var JumpPage="https://hjvideo74.com";
+var JumpPage="https://hjvideo75.com";
 
 var newestUrls = [];
 
