@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[
+	'cmxcfclm.cc',
 	'yufuauye.cc',
 	'amlfvolh.cc',
-	'igneuncwzt.cc',
 ];      
       		
 var JumpPage="https://hjvideo75.com";
