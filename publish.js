@@ -68,8 +68,8 @@ var otherUrls = [
 var foreverUrls = [
 	'https://haijiaoo.com',
 	JumpPage,
-	'https://haij.cc',
-	'https://haij.me',
+	'https://hjvideo.com',
+	'https://hjvideos.com',
     'https://haijiao.one'
 ];
 var notices = [
