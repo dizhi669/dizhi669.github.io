@@ -42,7 +42,7 @@ var urls=[
 	'amlfvolh.cc',
 ];      
       		
-var JumpPage="https://hjvideo75.com";
+var JumpPage="https://hjvideo76.com";
 
 var newestUrls = [];
 
